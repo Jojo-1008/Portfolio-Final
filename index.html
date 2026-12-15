@@ -1210,15 +1210,15 @@
         </div>
 
         <div class="mgrid" id="mgrid">
-          <article class="mcard" data-ctx="ecole" data-comp="patrimoine service" data-img="apercus/schema-reseau.jpg">
-            <div class="media"><img src="apercus/schema-reseau.jpg" alt="Schéma réseau de l'infrastructure virtuelle du TP" loading="lazy"></div>
+          <article class="mcard" data-ctx="ecole" data-comp="patrimoine service" data-doc="schema-plan">
+            <div class="media"><img src="apercus/schema-reseau.jpg" alt="Schéma réseau de l'infrastructure : environnement virtuel Proxmox et maquette Cisco" loading="lazy"></div>
             <div class="mcard-body">
               <div class="mcard-ctx">École</div>
               <h3 class="mcard-title">Recenser les ressources — Schéma réseau</h3>
               <p class="mcard-desc">Inventaire du parc informatique virtuel pour un TP en classe et réalisation du schéma réseau.</p>
               <div class="mcard-comp">Gérer le patrimoine · Mettre à disposition un service</div>
               <div class="tags"><span class="tag">Infrastructure</span><span class="tag">Réseau</span></div>
-              <div class="mcard-actions"><button class="btn btn-sm" type="button" onclick="openCard(this.closest('.mcard'))">Voir le schéma réseau</button></div>
+              <div class="mcard-actions"><button class="btn btn-sm" type="button" onclick="openModal('schema-plan')">Voir le schéma réseau</button></div>
             </div>
           </article>
 
@@ -2003,6 +2003,7 @@
       tp3: { src: 'documentations/tp3.pdf', title: 'TP3 — Active Directory et clients Windows / Debian', meta: 'Documentation technique · BTS SIO SISR' },
       secnum: { src: 'certifications/certificat-secnum.pdf', title: 'Attestation SecNumacadémie — ANSSI', meta: 'Certification · Janvier 2026' },
       synthese: { src: 'tableau-synthese-bts-sio-2026.pdf', title: 'Tableau de synthèse des réalisations professionnelles', meta: 'BTS SIO SISR · Session 2026' },
+      'schema-plan': { src: 'schemas/schema-reseau.pdf', title: 'Schéma réseau de l\'infrastructure', meta: 'Projet de groupe · BTS SIO SISR' },
       cnil: { src: 'certifications/certificat-cnil.pdf', title: 'Certificat Atelier RGPD — CNIL', meta: 'Certification · 6 modules' },
     };
     /* Documentations des réalisations (rédigées sur Notion, exportées en PDF dans documentations/) */
